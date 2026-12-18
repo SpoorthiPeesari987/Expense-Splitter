@@ -1,7 +1,7 @@
 # Environment & secrets
 .env
 frontend/.env
-GEMINI.md
+
 
 # Python
 __pycache__/
@@ -21,4 +21,3 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
-docs/*_GUIDE.md
